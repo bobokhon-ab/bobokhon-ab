@@ -25,7 +25,7 @@ Also looking to take on more leadership — guiding teams and helping others gro
 
 **Let's connect on [LinkedIn](https://www.linkedin.com/in/bobokhon-abdurakhmanov/)** 
 
-**Let’s talk:** abdurakhmanovbobokhon@gmail.com
+**Let’s talk:** bobokhon.ab@gmail.com
 
   </tr>
 </table>
