@@ -1,31 +1,11 @@
-<h1>Bob's ML Engineering Journey 🚀</h1>
+# Bobokhon Abdurakhmanov
+AI engineer in Tashkent. I build LLM agents, RAG systems and evaluations that run in production.
 
-<table>
-  <tr>
-    <td><img src="./photo.png" alt="Bob's photo" width="450"/></td>
-    <td>
+- **Voice AI:** 7 production agents for a Mexican fintech, 700K+ sessions a month (Newo.ai)
+- **Customs classification:** [tnved-uz](https://github.com/bobokhon-ab/tnved-uz): benchmark, v2 system and leak-free evaluation for Uzbek customs codes
+- **Research:** [Cheating Is Not Collusion](https://github.com/bobokhon-ab/collusion-sprint-cheating-is-not-collusion): LLM monitors for multi-agent collusion
+- **Lexora:** legal RAG assistant with 400+ active users
 
-<strong>Data Scientist | Machine Learning Engineer</strong>  
-I don’t just build models — I work to understand the data, the context, and the problem.  
-For me, good machine learning starts with knowing what the data represents and why it matters. That’s what makes solutions useful.
+**Stack:** Python, FastAPI, LangGraph, Qdrant, LangSmith, MCP, Docker, GCP
 
-<br>
-
-**What I do:**  
-Some days I’m tuning models. Other days I’m digging into a new domain to understand its data.  
-I’ve also mentored interns, run interviews, and helped build teams.
-
-<br>
-
-**What I’m focusing on:**  
-I’m getting deeper into ML research to sharpen my skills and stay current.  
-Also looking to take on more leadership — guiding teams and helping others grow.
-
-<br>
-
-**Let's connect on [LinkedIn](https://www.linkedin.com/in/bobokhon-abdurakhmanov/)** 
-
-**Let’s talk:** bobokhon.ab@gmail.com
-
-  </tr>
-</table>
+Open to remote AI engineering roles · [LinkedIn](https://www.linkedin.com/in/bobokhon-abdurakhmanov/) · [X](https://x.com/bobokhon_ab)
